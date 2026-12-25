@@ -2,7 +2,7 @@
 
 **Full-stack developer · B.Tech in Information Technology at NSUT**
 
-I build web apps with React, TypeScript and Node.js. Two questions have shaped my recent projects. What happens when two people try to book the last seat? How can an AI assistant show exactly where it found an answer?
+I build full-stack applications with React, TypeScript, Node.js and Python. My main interests are backend engineering, real-time systems and applied AI.
 
 [LinkedIn](https://www.linkedin.com/in/vinayak-khandelwal-27975128b/) · [Email](mailto:khandelwal15vinayak@gmail.com)
 
