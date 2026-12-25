@@ -2,7 +2,7 @@
 
 **Full-stack developer · B.Tech in Information Technology at NSUT**
 
-I build web apps with React, TypeScript and Node.js. Two questions have shaped my recent projects. What happens when two people try to book the last seat? How does a live scoreboard catch up after a connection drops?
+I build web apps with React, TypeScript and Node.js. Two questions have shaped my recent projects. What happens when two people try to book the last seat? How can an AI assistant show exactly where it found an answer?
 
 [LinkedIn](https://www.linkedin.com/in/vinayak-khandelwal-27975128b/) · [Email](mailto:khandelwal15vinayak@gmail.com)
 
@@ -12,9 +12,9 @@ I build web apps with React, TypeScript and Node.js. Two questions have shaped m
 
 When two attendees select the same seat, an atomic MongoDB update gives one of them a two-minute hold. Socket.IO updates the seat map for everyone else. At checkout, a single transaction saves the booking and tickets together.
 
-### [Krikbuzz Live](https://github.com/vinayak15khandelwal/Krikbuzz) · Cricket scoreboard
+### [Verity](https://github.com/vinayak15khandelwal/Verity) · AI support chatbot
 
-Follow a simulated five-over match in the browser. The client tracks the last ball it received. After a disconnect, it replays missed deliveries in order over WebSocket before resuming live updates.
+Verity answers questions about uploaded documents and cites the exact passages it used. I built the retrieval pipeline with FastAPI, MiniLM embeddings and ChromaDB. When the documents don’t cover a question, Verity says so and can connect the user with a human agent.
 
 ### [Execify](https://github.com/vinayak15khandelwal/Execify) · Local code playground
 
